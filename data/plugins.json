@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "lastUpdated": "2026-11-26T11:54:51.655Z",
+  "lastUpdated": "2026-12-05T07:20:49.786Z",
   "items": [
     {
       "id": "plugin-42crunch-api-security-testing",
@@ -81,7 +81,7 @@
       "id": "plugin-agentforce-adlc",
       "name": "agentforce-adlc",
       "type": "plugin",
-      "url": "https://github.com/SalesforceAIResearch/agentforce-adlc",
+      "url": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc",
       "description": "Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, and optimize .agent files",
       "author": {
         "name": "Anthropic",
@@ -1502,32 +1502,6 @@
       "install": {
         "method": "plugin",
         "command": "/plugin install confidence",
-        "marketplace": "claude-plugins-official"
-      }
-    },
-    {
-      "id": "plugin-convex",
-      "name": "convex",
-      "type": "plugin",
-      "url": "https://github.com/get-convex/convex-backend-skill",
-      "description": "Official Convex plugin for Claude Code with bundled Convex skills, the convex-expert subagent for code-writing, a runtime-error monitor, and MCP access for backend development, schema design, real-time features, auth, file storage, scheduled jobs, and AI agents.",
-      "author": {
-        "name": "Convex"
-      },
-      "category": "database",
-      "tags": ["database"],
-      "detection": {
-        "keywords": ["database", "database", "sql", "nosql"],
-        "dependencies": ["prisma", "@prisma/client", "mongoose", "typeorm"]
-      },
-      "metrics": {
-        "source": "community",
-        "isOfficial": false,
-        "securityScore": 100
-      },
-      "install": {
-        "method": "plugin",
-        "command": "/plugin install convex",
         "marketplace": "claude-plugins-official"
       }
     },
@@ -4278,31 +4252,6 @@
       "install": {
         "method": "plugin",
         "command": "/plugin install runway-api",
-        "marketplace": "claude-plugins-official"
-      }
-    },
-    {
-      "id": "plugin-salesforce-development",
-      "name": "salesforce-development",
-      "type": "plugin",
-      "url": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development",
-      "description": "Build Salesforce apps and agents using these core building blocks: metadata, Apex, deploy/retrieve, security, reporting, and generated installed-versus-available capability discovery.",
-      "author": {
-        "name": "Salesforce"
-      },
-      "category": "development",
-      "tags": ["development"],
-      "detection": {
-        "keywords": ["development", "development", "coding", "ide"]
-      },
-      "metrics": {
-        "source": "community",
-        "isOfficial": false,
-        "securityScore": 100
-      },
-      "install": {
-        "method": "plugin",
-        "command": "/plugin install salesforce-development",
         "marketplace": "claude-plugins-official"
       }
     },
