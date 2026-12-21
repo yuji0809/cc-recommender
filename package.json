@@ -56,14 +56,14 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.11",
     "@cc-audit/cc-audit": "^3.2.14",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^4.1.12",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "lint-staged": "^17.7.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
     "vitest": "^4.1.12"
   },
   "packageManager": "pnpm@10.12.3",
